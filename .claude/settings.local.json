@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const p = require\\('./node_modules/electron/package.json'\\); console.log\\(p.scripts ? JSON.stringify\\(p.scripts, null, 2\\) : 'no scripts'\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(powershell -Command \"Expand-Archive -Force -Path 'C:\\\\Users\\\\yumo\\\\AppData\\\\Local\\\\electron\\\\Cache\\\\8c7824b3a2283b8f1522f41fcfadb3b2f59c68b9df41188b0caaabf8ec8fc0d9\\\\electron-v42.2.0-win32-x64.zip' -DestinationPath 'E:\\\\vibe coding\\\\project\\\\历史粘贴板\\\\node_modules\\\\electron\\\\dist'\")",
+      "Bash(npx electron *)",
+      "Bash(\"./node_modules/electron/dist/electron.exe\" .)",
+      "Bash(node node_modules/electron/cli.js .)",
+      "Bash(\"./node_modules/electron/dist/electron.exe\" --version)",
+      "Bash(echo \"console.log\\('electron module:', Object.keys\\(require\\('electron'\\)\\).slice\\(0,10\\)\\)\")",
+      "Bash(\"./node_modules/electron/dist/electron.exe\" test-main.js)",
+      "Bash(cd /tmp)",
+      "Bash(echo \"console.log\\('electron:', Object.keys\\(require\\('electron'\\)\\).slice\\(0,10\\)\\)\")",
+      "Bash(\"E:/vibe coding/project/历史粘贴板/node_modules/electron/dist/electron.exe\" test-main.js)",
+      "Bash(rm -rf node_modules/electron)",
+      "Bash(export ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/)",
+      "Bash(npm install *)",
+      "Bash(wc -c /c/Users/yumo/AppData/Local/Temp/claude/e--vibe-coding-project------/61713365-63f0-4fa8-8a06-dacd25b2566b/tasks/bl316nu75.output 2>/dev/null)",
+      "Read(//c/Users/yumo/AppData/Local/Temp/claude/e--vibe-coding-project------/61713365-63f0-4fa8-8a06-dacd25b2566b/tasks/**)"
+    ]
+  }
+}

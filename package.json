@@ -1,0 +1,67 @@
+{
+  "name": "clipboard-history",
+  "version": "1.0.0",
+  "description": "Windows 历史粘贴板 - 记录文字和图片的剪贴板历史管理工具",
+  "main": "main.js",
+  "scripts": {
+    "start": "set ELECTRON_RUN_AS_NODE= && node_modules/electron/dist/electron.exe .",
+    "build": "electron-builder",
+    "rebuild": "npx @electron/rebuild"
+  },
+  "keywords": [
+    "clipboard",
+    "history",
+    "windows"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "electron-store": "^11.0.2"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^4.0.4",
+    "electron": "35.0.0",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.clipboard-history.app",
+    "productName": "历史粘贴板",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "database.js",
+      "renderer/**/*",
+      "node_modules/**/*",
+      "!node_modules/.cache",
+      "!node_modules/electron"
+    ],
+    "extraResources": [],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "历史粘贴板",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico"
+    }
+  }
+}

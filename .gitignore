@@ -1,0 +1,4 @@
+# 忽略所有构建输出和依赖
+dist/
+node_modules/
+*.exe

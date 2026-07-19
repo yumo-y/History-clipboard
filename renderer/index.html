@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>历史粘贴板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 自定义标题栏 -->
+  <div id="titlebar">
+    <span id="titlebar-text">历史粘贴板</span>
+    <div id="titlebar-actions">
+      <button id="btn-settings" title="设置">&#9881;</button>
+      <button id="btn-minimize" title="最小化">&minus;</button>
+    </div>
+  </div>
+
+  <!-- 搜索栏 -->
+  <div id="search-bar">
+    <input type="text" id="search-input" placeholder="搜索历史记录..." autocomplete="off">
+  </div>
+
+  <!-- 卡片列表 -->
+  <div id="clip-list"></div>
+
+  <!-- 空状态 -->
+  <div id="empty-state">
+    <div id="empty-icon">&#128203;</div>
+    <div id="empty-text">暂无剪贴板记录</div>
+    <div id="empty-hint">复制文字或图片后会自动出现在这里</div>
+  </div>
+
+  <!-- 搜索无结果 -->
+  <div id="no-result" style="display:none">
+    <div id="no-result-text">没有找到匹配的内容</div>
+  </div>
+
+  <!-- 设置弹窗 -->
+  <div id="settings-overlay" style="display:none">
+    <div id="settings-modal">
+      <h3 id="settings-title">设置</h3>
+
+      <div class="setting-group">
+        <label class="setting-label">保留天数</label>
+        <div class="radio-group">
+          <label class="radio-item">
+            <input type="radio" name="retention" value="1">
+            <span>1 天</span>
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="retention" value="3">
+            <span>3 天</span>
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="retention" value="5">
+            <span>5 天</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label">开机自启动</label>
+        <label class="toggle">
+          <input type="checkbox" id="auto-start-toggle">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <button id="settings-close">确定</button>
+    </div>
+  </div>
+
+  <!-- 提示 Toast -->
+  <div id="toast" style="display:none">已复制</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
